@@ -1,5 +1,11 @@
 # Development changelog
 
+## 2026-12-26: Crawlers kept out of the endless filtered views
+- **Problem:** `fairvalue-web` answered over 100,000 requests on 26 December. In a sample of the busiest minute, 95% came from a crawler identifying as ClaudeBot, opening `/terminal?focus=…` and `/players/…?from=…&seq=…` once per player and filter. Each view links to more, and all are rendered on request.
+- **Fix:** `robots.txt` disallows those query views. The pages themselves and the share images (which also carry a `?`) stay open. It is a request, not a block: a crawler can ignore it.
+- **Deployed:** the `web:901c424` image plus one layer holding this rule, tagged `0f91763` (same source otherwise, apart from the licence field in `package.json`). Tested on a no-traffic revision first: 12 routes the same size as live. To go back, send traffic to revision `fairvalue-web-00006-ff7`.
+- **Checks:** web 194 pass, tsc passes.
+
 ## 2026-11-06: MIT licence for the code
 - `LICENSE` (MIT, Mohak Mandwani) for the source code and documentation, with a scope note: data, Berlin portraits (CC BY-SA 4.0), flag icons and third-party fonts and packages keep their own terms. README, model card, `pyproject.toml` and `web/package.json` updated.
 

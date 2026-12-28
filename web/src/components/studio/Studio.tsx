@@ -175,6 +175,7 @@ export function Studio() {
     });
     setSubmittedKey(keyOf(useDraft, useModel));
     setStatus("done");
+    if (!quiet) window.mohakTrack?.("valued"); // not the automatic first valuation
     if (!quiet && window.matchMedia("(max-width: 1099px)").matches) {
       resultRef.current?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
     }

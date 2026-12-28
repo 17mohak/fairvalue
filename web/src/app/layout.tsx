@@ -55,6 +55,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />
+        {/* Anonymous visit and action counts, without cookies. */}
+        <script async src="https://mohak.codes/t.js" data-project="fairvalue" />
       </body>
     </html>
   );

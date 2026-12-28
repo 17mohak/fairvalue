@@ -1,5 +1,8 @@
 # Development changelog
 
+## 2026-12-28: Visit and action counts
+- The site loads `https://mohak.codes/t.js`: page views and two actions (a valuation run in the Studio, a player added to a watchlist), sent to GoatCounter without cookies or query strings. Nothing about the profile or player is sent.
+
 ## 2026-12-26: Crawlers kept out of the endless filtered views
 - **Problem:** `fairvalue-web` answered over 100,000 requests on 26 December. In a sample of the busiest minute, 95% came from a crawler identifying as ClaudeBot, opening `/terminal?focus=…` and `/players/…?from=…&seq=…` once per player and filter. Each view links to more, and all are rendered on request.
 - **Fix:** `robots.txt` disallows those query views. The pages themselves and the share images (which also carry a `?`) stay open. It is a request, not a block: a crawler can ignore it.

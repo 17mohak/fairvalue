@@ -18,6 +18,7 @@ export function WatchButton({ id, name, className, withLabel = false }: { id: nu
       onClick={(e) => {
         e.stopPropagation();
         quickWatch(id, !on);
+        if (!on) window.mohakTrack?.("watched");
       }}
       data-on={on || undefined}
     >

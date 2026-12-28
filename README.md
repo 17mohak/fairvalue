@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://fairvalue.web.app"><img src="docs/assets/readme/banner.svg" alt="FairValue: football market values, measured and audited. Price the player. Audit the price." width="100%"></a>
+<a href="https://fairvalue.mohak.codes"><img src="docs/assets/readme/banner.svg" alt="FairValue: football market values, measured and audited. Price the player. Audit the price." width="100%"></a>
 
 **A model that values footballers without ever being told their nationality,<br>and an audit of who it still gets wrong.**
 
-**[Open FairValue →](https://fairvalue.web.app)**
+**[Open FairValue →](https://fairvalue.mohak.codes)**
 
 </div>
 
